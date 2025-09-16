@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Sekolah - SMKS Mahaputra Cerdas Utama</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      background: #fdfdfd;
+      color: #2c3e50;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f39c12;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .hero {
+      background: #f1c40f;
+      color: #2c3e50;
+      padding: 70px 20px;
+      border-radius: 10px;
+      margin: 30px auto;
+    }
+    .content {
+      max-width: 900px;
+      margin: auto;
+      text-align: justify;
+    }
+    .content h3 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+      color: #34495e;
+    }
+    .content p {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    .content img {
+      display: block;
+      margin: 25px auto;
+      max-width: 70%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .foto img {
+      width: 70%;
+      max-width: 500px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SMKS Mahaputra Cerdas Utama</h1>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#profil">Profil</a>
+      <a href="#jurusan">Jurusan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section id="beranda" class="hero">
+    <h2>Selamat Datang di Website Sekolah</h2>
+    <p>SABISA BISA KUDU BISA</p>
+  </section>
+
+  <!-- Profil + Foto Sekolah -->
+  <section id="profil" class="content">
+    <h3>Profil Singkat</h3>
+    <p>
+      SMKS Mahaputra Cerdas Utama adalah sekolah menengah kejuruan swasta yang terletak di Kecamatan Katapang, Kabupaten Bandung, Jawa Barat. Berdiri sejak tahun 2016, sekolah ini berkomitmen untuk memberikan pendidikan vokasi yang unggul dan relevan dengan kebutuhan industri dan perkembangan teknologi.
+    </p>
+    <p>
+      Dengan akreditasi A, SMKS Mahaputra Cerdas Utama mengusung visi mencetak generasi muda yang kreatif, kompeten, berkarakter, serta peduli lingkungan. Dalam pengembangan siswanya, sekolah ini menyediakan fasilitas yang mendukung, berbagai jurusan keahlian, dan program ekstrakurikuler yang beragam.
+    </p>
+    <p>
+      Motto kami: <strong>"SABISA BISA KUDU BISA"</strong>, melambangkan semangat kerja keras, percaya diri, dan tanggung jawab yang terus kami dorong di setiap siswa.
+    </p>
+    <img src="mahaputra.jpg" alt="Foto Sekolah Mahaputra">
+  </section>
+
+  <!-- Jurusan -->
+  <section id="jurusan" class="foto">
+    <h3>Jurusan</h3>
+    <div>
+      <h4>DKV (Desain Komunikasi Visual)</h4>
+      <p>Jurusan DKV memfokuskan pada pengembangan keterampilan visual dan kreatif seperti desain grafis, ilustrasi, media digital, serta komunikasi visual untuk menyampaikan ide melalui gambar dan multimedia.</p>
+      <img src="dkv.jpg" alt="Desain Komunikasi Visual">
+    </div>
+    <div>
+      <h4>PPLG (Pengembangan Perangkat Lunak & Gim)</h4>
+      <p>Jurusan PPLG mengajarkan pemrograman, pembuatan aplikasi & gim, serta pengembangan software agar siswa siap kerja di bidang teknologi informasi dan kreatif digital.</p>
+      <img src="pplg.jpg" alt="Pengembangan Perangkat Lunak & Gim">
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="content">
+    <h3>Kontak & Lokasi</h3>
+    <p>Telepon / Fax: 022-85876147</p>
+    <p>Email: smkmahaputracerdasutama@gmail.com</p>
+    <p>Alamat: Jl. Katapang-Andir Km. 4, Kp. Pasantren, Desa Sukamukti, Kecamatan Katapang, Kabupaten Bandung, Jawa Barat</p>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.661604527885!2d107.57982!3d-6.9980283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e979a52632b7%3A0x123456789abcdef!2sSMKS%20Mahaputra%20Cerdas%20Utama!5e0!3m2!1sid!2sid!4v1726423456789!5m2!1sid!2sid" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SMKS Mahaputra Cerdas Utama. All rights reserved.</p>
+  </footer>
+</body>
+</html>
